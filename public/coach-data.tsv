@@ -1,0 +1,134 @@
+#config
+key	value
+coach_name	Marcus Steele
+coach_title	Fitness & Lifestyle Transformation Coach
+coach_type	lifestyle
+logo_text	STEELE
+currency	USD
+theme	dark
+primary_color	#C6F84E
+accent_color	#FF5A1F
+font_heading	Oswald
+font_body	Barlow
+site_domain	https://marcussteele.example.com
+email	train@marcussteele.example.com
+phone	+1 (555) 740-2200
+location	Miami, FL · Online worldwide
+calcom_link	marcus/intro-call
+cta_primary_text	Start your transformation
+linkedin	https://linkedin.com/in/marcussteele
+twitter	https://x.com/marcussteele
+instagram	https://instagram.com/marcussteele
+facebook
+meta_title	Fitness & Lifestyle Coaching for Real Results | Marcus Steele
+meta_description	Build muscle, burn fat, and forge unbreakable discipline. Proven training and nutrition coaching with accountability that gets results. Book your free intro call.
+meta_keywords	fitness coach, personal trainer, body transformation, strength coaching, online coaching, fat loss
+og_image	https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200&q=75&auto=format&fit=crop
+show_testimonials	true
+show_pricing	true
+show_faq	true
+show_blog	true
+footer_tagline	Build the body. Forge the discipline. No excuses.
+
+#nav
+label	anchor
+About	#about
+Programs	#services
+Pricing	#pricing
+Results	#testimonials
+Blog	#blog
+FAQ	#faq
+
+#meta
+key	value
+services_eyebrow	The programs
+services_heading	Pick your path to a stronger you
+services_intro	Whether you're starting out or chasing a podium, there's a system built for your goal.
+testimonials_eyebrow	Real results
+testimonials_heading	Transformations that speak for themselves
+testimonials_intro	No filters, no shortcuts — just hard work and a proven system.
+pricing_eyebrow	Coaching plans
+pricing_heading	Invest in the strongest version of you
+pricing_intro	Transparent monthly coaching. Cancel anytime. Results guaranteed if you put in the work.
+faq_eyebrow	Got questions
+faq_heading	Everything you need to know
+faq_intro	Still unsure? Book a free intro call and let's talk.
+blog_eyebrow	The playbook
+blog_heading	Training, nutrition & mindset
+blog_intro	No-BS guides to help you train smarter and live stronger.
+
+#hero
+key	value
+badge	500+ transformations delivered
+headline	Build the *body*. Forge the *discipline*.
+subheadline	Online coaching for people who are done making excuses. Get a training and nutrition system built for your body, your goals, and your life — with the accountability to actually follow through.
+cta_text	Start your transformation
+cta_secondary_text	See the programs
+cta_secondary_url	#services
+image	https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=900&q=75&auto=format&fit=crop
+image_alt	Marcus Steele training hard in the gym
+float_icon	flame
+float_value	12 wks
+float_label	to visible results
+stat1_value	500+
+stat1_label	clients transformed
+stat2_value	50K+
+stat2_label	lbs shed by clients
+stat3_value	4.9/5
+stat3_label	client rating
+
+#about
+key	value
+eyebrow	Meet your coach
+heading	I don't sell hacks. I build disciplined, strong humans.
+image	https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=75&auto=format&fit=crop
+image_alt	Marcus Steele coaching a client through a lift
+intro	I help busy people build muscle, drop fat, and develop discipline that carries into every part of their life.
+story	<p>I was the skinny-fat kid who tried every fad and got nowhere. Then I learned the truth: there are no shortcuts — just smart training, honest nutrition, and relentless consistency.</p><p>Over the last 8 years I've coached <strong>500+ clients</strong> to transformations they didn't think were possible. Pro athletes, exhausted parents, founders pulling 80-hour weeks. The system works because it's built around <em>your</em> life, not a cookie-cutter plan.</p>
+points	8+ years coaching 500+ clients|NASM-certified trainer & nutrition coach|Trained pro athletes and total beginners alike|Discipline-first, sustainable, no fad nonsense
+signature	— Marcus
+
+#services
+name	slug	target_audience	description	duration	frequency	deliverables	price	pricing_model	icon	cta_text	order
+12-Week Body Recomp	body-recomp	Beginners & busy professionals	A complete reset: build lean muscle and strip fat with a plan that fits around a hectic schedule.	12 weeks	Weekly check-ins	Custom training program|Flexible nutrition plan|Weekly video check-ins|Form review & feedback			barbell	See plans & pricing	1
+Strength & Performance	strength-performance	Intermediate lifters chasing PRs	Periodized programming to add serious strength and athletic performance without burning out.	16 weeks	Bi-weekly calls	Periodized strength program|Performance nutrition|Bi-weekly coaching calls|Recovery & mobility protocol			flame	See plans & pricing	2
+Elite 1:1 Coaching	elite-coaching	Serious about a total transformation	My highest-touch program — fully bespoke training, nutrition, and accountability with direct access to me.	6 months	2x weekly + daily chat	Fully bespoke program|Daily WhatsApp access|2x weekly calls|Habit & mindset coaching|Lifetime resource vault			trophy	See plans & pricing	3
+
+#testimonials
+client_name	role	company	industry	testimonial	result_metric	result_value	photo	rating
+Derek Holloway	Software Engineer	Remote	Tech	Marcus rebuilt my body and my discipline. I'm down two belt sizes, benching more than ever, and I actually have energy for my kids again. Best investment I've made.	Fat lost	-38 lbs in 5 months	https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=96&q=75&auto=format&fit=crop	5
+Tyrell Banks	Sales Director	B2B SaaS	Sales	I'd plateaued for years. The periodized programming and accountability got me past every sticking point. Added 90 lbs to my total in one cycle.	Strength gain	+90 lbs total	https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&q=75&auto=format&fit=crop	5
+Jenna Cole	Founder	Wellness Startup	Entrepreneur	As a busy founder I needed something that fit my chaos. Marcus built a plan around my life and held me accountable. Strongest and leanest I've ever been.	Body recomp	-22 lbs, +visible muscle	https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=96&q=75&auto=format&fit=crop	5
+
+#pricing
+tier_name	slug	price	currency	billing	duration	target_audience	features	excluded	is_popular	cta_text	order
+Kickstart	kickstart	149	USD	monthly	3 month minimum	Self-starters who need a plan	Custom training program|Monthly nutrition targets|App-based workout tracking|Monthly check-in	Weekly calls|Daily messaging|Bespoke programming	false	Get started	1
+Transform	transform	299	USD	monthly	4 month engagement	Most people serious about change	Everything in Kickstart|Weekly video check-ins|Form review & feedback|Adjustments every week|Email & chat support	Daily messaging|Bespoke 1:1	true	Start transforming	2
+Elite	elite	599	USD	monthly	6 month engagement	All-in transformation seekers	Everything in Transform|2x weekly 1:1 calls|Daily WhatsApp access|Fully bespoke programming|Mindset & habit coaching|Lifetime resource vault		false	Apply now	3
+
+#faq
+question	answer	category	order
+Do I need a gym, or can I train at home?	<p>Both work. Your program is built around the equipment you have — full commercial gym, garage setup, or just dumbbells and bands at home. We adapt the plan to your reality.</p>	process	1
+I'm a total beginner. Is this for me?	<p>Absolutely. A huge chunk of my clients start from zero. You'll get step-by-step programming, form videos, and check-ins so you always know exactly what to do — no guesswork, no intimidation.</p>	fit	2
+How much time per week does it take?	<p>Most clients train 3–4 times per week, 45–60 minutes per session. The nutrition approach is flexible, not restrictive — no weighing every gram or living on chicken and rice.</p>	commitment	3
+What results can I realistically expect?	<p>With consistent effort, most clients see visible changes within 4–6 weeks and major transformations by 12 weeks. Results depend on your starting point and how well you follow the plan — but the system is proven.</p>	results	4
+What if I have an injury or limitation?	<p>We work around it. I program intelligently around injuries and movement restrictions, and coordinate with your physio if needed. Training should build you up, not break you down.</p>	fit	5
+Can I cancel if it's not working?	<p>Yes. Plans are month-to-month after the minimum term and you can cancel anytime. But if you show up and do the work, it <em>will</em> work — that's the whole point of the accountability system.</p>	pricing	6
+
+#blog
+title	slug	meta_description	content	publish_date	category	tags	reading_time	image	image_alt	author	featured
+The Only 5 Lifts You Actually Need to Build Muscle	five-lifts	Forget the endless exercise list. Master these five compound lifts and you'll build more muscle than 90% of gym-goers.	<p>Walk into any gym and you'll see people doing 15 different machine exercises with zero plan. Here's the truth: you can build an impressive physique with just five movements.</p><h2>1. The Squat</h2><p>The king of lower-body development. Nothing builds legs and core stability like a heavy squat.</p><h2>2. The Deadlift</h2><p>Total-body power. The deadlift trains your posterior chain — back, glutes, hamstrings — like nothing else.</p><h2>3. The Bench Press</h2><p>The classic upper-body builder for chest, shoulders, and triceps.</p><h2>4. The Overhead Press</h2><p>Strong, capped shoulders and a rock-solid core. Underrated and essential.</p><blockquote>Master the basics before you chase the fancy stuff.</blockquote><h2>5. The Pull-Up</h2><p>Build a wide, powerful back and a grip that won't quit. Add weight as you get stronger.</p><p>Progressively overload these five, eat enough protein, and sleep. That's 90% of the game.</p>	2026-05-18	insights	training,muscle,strength	5	https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700&q=75&auto=format&fit=crop	A heavy kettlebell on a gym floor	Marcus Steele	true
+Nutrition Without the Misery: How to Eat for Results	nutrition-no-misery	Fat loss doesn't require starving yourself or eating bland food. Here's how to build a flexible nutrition approach you can actually stick to.	<p>The reason most diets fail isn't lack of willpower — it's that they're miserable and unsustainable. Here's a better way.</p><h2>Protein Is Non-Negotiable</h2><p>Aim for roughly 0.8–1g of protein per pound of target bodyweight. It builds muscle, keeps you full, and protects your gains in a deficit.</p><h2>Eat Foods You Enjoy</h2><p>Flexible dieting means you can fit your favorite foods into your targets. Consistency beats perfection every single time.</p><h2>Master the Plate</h2><p>Half veggies, a palm of protein, a fist of carbs, a thumb of fats. Simple, repeatable, effective.</p><blockquote>The best diet is the one you can actually follow for life.</blockquote><p>Stop chasing extremes. Build habits that survive a busy week, a vacation, and a bad day.</p>	2026-04-22	resources	nutrition,fat-loss,habits	6	https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700&q=75&auto=format&fit=crop	A balanced healthy meal bowl	Marcus Steele	false
+Discipline Beats Motivation: Building Habits That Stick	discipline-over-motivation	Motivation is fleeting. Discipline is built. Here's the framework I use to help clients show up long after the hype fades.	<p>Everyone feels motivated on day one. The clients who transform are the ones who keep showing up on day 40, when motivation is long gone.</p><h2>Shrink the Habit</h2><p>Make the first step so small it's impossible to skip. Can't face a full workout? Commit to putting on your shoes. Momentum follows action.</p><h2>Anchor It</h2><p>Attach your new habit to an existing one. Train right after your morning coffee, every day. The trigger does the remembering for you.</p><h2>Track the Streak</h2><p>What gets measured gets done. A simple checkmark each day builds a chain you won't want to break.</p><blockquote>You don't need more motivation. You need a system that runs without it.</blockquote><p>Build the system, trust the process, and let discipline do the heavy lifting.</p>	2026-04-03	insights	mindset,habits,discipline	5	https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=700&q=75&auto=format&fit=crop	An athlete resting and recovering after a workout	Marcus Steele	false
+
+#cta_final
+key	value
+heading	Ready to build something stronger?
+subheadline	Book a free, no-pressure intro call. We'll map your goals and I'll show you exactly how to get there.
+cta_text	Book your free intro call
+
+#footer
+key	value
+about_text	Online fitness and lifestyle coaching for people who are done making excuses. Smart training, honest nutrition, real accountability.
+cta_text	Your transformation starts with one conversation.
+copyright	All rights reserved.
